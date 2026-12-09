@@ -1,0 +1,15 @@
+{
+  "name": "wokweek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chinese-inspired dinner planning, without the daily decision.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "node --check web/app.js && node --check web/engine.js && node --check web/data.js",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}

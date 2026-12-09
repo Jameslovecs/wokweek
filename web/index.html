@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f493d">
+  <meta name="description" content="Take dinner off your mind. A free Chinese-inspired meal planner with personalized menus, recipes, grocery lists, and a practical prep guide. No account needed.">
+  <meta property="og:title" content="Wokweek — Dinner, off your mind.">
+  <meta property="og:description" content="Your week of Chinese-inspired dinners, sorted. Personalize, swap, shop, and cook — free, without an account.">
+  <meta property="og:type" content="website">
+  <title>Wokweek — Dinner, off your mind.</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Wokweek home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 15h22c-1 8-5 11-11 11S6 23 5 15Z" fill="currentColor"/><path d="m13 5 4 8m5-10-2 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>wokweek<span class="brand-period">.</span></a>
+      <nav aria-label="Main navigation"><button class="nav-link active" data-view="week" aria-current="page">Your week</button><button class="nav-link" data-view="recipes">Recipe book</button><button class="nav-link" data-view="prep">Prep guide</button></nav>
+      <button class="button button-outline header-personalize" data-action="preferences"><span data-icon="sliders"></span><span>Your preferences</span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="little-line"></span> GOOD FOOD. LESS FIGURING IT OUT.</p><h1 id="hero-title">Dinner, off <br>your <em>mind.</em></h1><p class="hero-description">Chinese-inspired meals that fit your life.<br>A week of good dinners, one grocery list,<br>and a little more time for you.</p><button class="button button-primary button-large" data-action="preferences"><span data-icon="sparkles"></span>Build my week</button><p class="hero-note"><span data-icon="check"></span> Free to use. No account. Just good food.</p></div>
+      <div class="hero-art"><img src="./assets/weeknight-table.jpg" width="1536" height="1024" alt="Illustration of ginger chicken, bok choy and rice, with tomato eggs and sliced cucumber" fetchpriority="high"><div class="hero-sticker"><span>GOOD DAYS<br>START WITH</span><strong>good food.</strong><svg viewBox="0 0 60 12" aria-hidden="true"><path d="M2 9Q30 0 58 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div class="art-caption">A little inspiration for your dinner table.</div></div>
+    </section>
+    <div id="shared-banner"></div>
+    <section id="week-view" class="view" aria-labelledby="week-heading"></section>
+    <section id="recipes-view" class="view" aria-labelledby="recipes-heading" hidden></section>
+    <section id="prep-view" class="view" aria-labelledby="prep-heading" hidden></section>
+    <section class="how-strip" aria-label="How Wokweek works"><div><span class="how-icon" data-icon="sliders"></span><div><h3>Make it yours</h3><p>Your tastes, your time, your table.</p></div></div><div><span class="how-icon" data-icon="basket"></span><div><h3>Shop once, stress less</h3><p>One list. Everything adds up.</p></div></div><div><span class="how-icon" data-icon="bowl"></span><div><h3>Eat something good</h3><p>Simple recipes. Satisfying dinners.</p></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="./">wokweek.</a><p>More living. Less “what’s for dinner?”</p><div><button class="text-button" data-action="about">About & privacy</button><button class="text-button" data-action="methodology">Our estimates</button><a href="https://github.com/Jameslovecs/wokweek" target="_blank" rel="noopener noreferrer">Open source <span data-icon="external"></span></a></div><small>A free planning tool. Meal delivery is not currently offered.</small></footer>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="print-content" aria-hidden="true"></div>
+  <noscript><div class="noscript">Wokweek needs JavaScript to personalize your plan. Please enable it and reload. No sign-in or payment is required.</div></noscript>
+</body>
+</html>
